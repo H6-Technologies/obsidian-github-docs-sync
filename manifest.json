@@ -1,0 +1,9 @@
+{
+  "id": "github-docs-sync",
+  "name": "GitHub Docs Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Connect a vault folder to a documents folder in a GitHub repository: pull, push and two-way sync with conflict protection.",
+  "author": "You",
+  "isDesktopOnly": false
+}
